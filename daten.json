@@ -1,5 +1,5 @@
 {
-  "stand": "12.12.2026 11:34",
+  "stand": "12.12.2026 11:36",
   "status": [
     {
       "count_Name": 11,
@@ -12,8 +12,8 @@
       "Status": "Kontaktiert"
     },
     {
-      "count_Name": 2,
-      "sum_Wert": 830,
+      "count_Name": 3,
+      "sum_Wert": 6767676768506,
       "Status": "Angebot"
     },
     {
